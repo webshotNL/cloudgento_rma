@@ -25,6 +25,11 @@ class FooterLink implements ArgumentInterface
         );
     }
 
+    /**
+     * Configured footer label, else the default. The default is a phrase of its own ("Return order"):
+     * plain "Return" is translated by Magento's language packs (nl_NL: "Retourzending"), which win over
+     * the module's CSV, so the link would no longer match the checkout notice.
+     */
     public function getLabel(): string
     {
         $label = $this->scopeConfig->getValue(
@@ -32,7 +37,7 @@ class FooterLink implements ArgumentInterface
             ScopeInterface::SCOPE_STORE
         );
 
-        return $label ?: (string) __('Return');
+        return $label ?: (string) __('Return order');
     }
 
     public function getUrl(): string
