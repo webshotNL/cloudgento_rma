@@ -15,8 +15,9 @@ then confirm), without logging in.
 ## Requirements
 
 - Magento Open Source / Adobe Commerce 2.4.4 or newer, PHP 8.1 or newer (see `composer.json`).
-- The Cloudgento Dashboard module (`Cloudgento_Dashboard`): the Returns menu sits under the Cloudgento
-  admin menu and the settings page uses its Help button. Install it first.
+- The Cloudgento Dashboard module (`cloudgento/module-dashboard` ^1.1, `Cloudgento_Dashboard`): the Returns
+  menu sits under the Cloudgento admin menu and the settings page uses its Help button. Composer installs it
+  as a dependency; for a manual install, install it first.
 
 ## Installation
 

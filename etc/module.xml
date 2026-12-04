@@ -7,6 +7,7 @@
             <module name="Magento_Email"/>
             <module name="Magento_Store"/>
             <module name="Magento_Ui"/>
+            <module name="Cloudgento_Dashboard"/>
         </sequence>
     </module>
 </config>
