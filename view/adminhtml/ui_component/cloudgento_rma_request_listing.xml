@@ -113,7 +113,7 @@
         <column name="status" sortOrder="40" component="Magento_Ui/js/grid/columns/select">
             <settings>
                 <filter>select</filter>
-                <label translate="true">Status</label>
+                <label translate="true">Request Status</label>
                 <dataType>select</dataType>
                 <options>
                     <option name="received" xsi:type="array">
