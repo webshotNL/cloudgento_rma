@@ -104,4 +104,4 @@
 "Customer Email:","E-mailadres klant:"
 "Customer Comment:","Opmerking klant:"
 "Text of the footer link. Leave empty for the default text (""Return order"").","Tekst van de link in de footer. Laat leeg voor de standaardtekst (""Retourneren"")."
-"Pre-purchase disclosure shown at checkout. {{footer_label}} is replaced by the text of the footer link. Leave empty to hide.","Informatie over het herroepingsrecht die vóór de aankoop in de checkout wordt getoond. {{footer_label}} wordt vervangen door de tekst van de footerlink. Laat leeg om te verbergen."
+"Pre-purchase disclosure shown at checkout. %footer_label% is replaced by the text of the footer link. Leave empty to hide.","Informatie over het herroepingsrecht die vóór de aankoop in de checkout wordt getoond. %footer_label% wordt vervangen door de tekst van de footerlink. Laat leeg om te verbergen."

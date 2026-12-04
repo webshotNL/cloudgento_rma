@@ -44,7 +44,7 @@ menu > Returns > Configuration. The requests are under Cloudgento > Returns > Re
 | General | Enable Withdrawal Module | On by default. |
 | General | Custom URL Path | Empty = `/returns`. No leading slash. |
 | General | Footer Link Label | Text of the footer link (also the order-page button). Empty = "Return order" (Dutch: "Retourneren"). |
-| General | Checkout Disclosure Text | Shown in the checkout; empty hides it. The default text is Dutch. `{{footer_label}}` is replaced by the footer link text. |
+| General | Checkout Disclosure Text | Shown in the checkout; empty hides it. The default text is Dutch. `%footer_label%` is replaced by the footer link text (the older `{{footer_label}}` still works). |
 | Return Page Content | Introduction Content | HTML above the withdrawal form. |
 | Notifications | Notify Merchant on Withdrawal | Off by default. |
 | Notifications | Merchant Notification Email | Address that receives the notifications. |

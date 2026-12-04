@@ -104,4 +104,4 @@
 "Customer Email:","Customer Email:"
 "Customer Comment:","Customer Comment:"
 "Text of the footer link. Leave empty for the default text (""Return order"").","Text of the footer link. Leave empty for the default text (""Return order"")."
-"Pre-purchase disclosure shown at checkout. {{footer_label}} is replaced by the text of the footer link. Leave empty to hide.","Pre-purchase disclosure shown at checkout. {{footer_label}} is replaced by the text of the footer link. Leave empty to hide."
+"Pre-purchase disclosure shown at checkout. %footer_label% is replaced by the text of the footer link. Leave empty to hide.","Pre-purchase disclosure shown at checkout. %footer_label% is replaced by the text of the footer link. Leave empty to hide."

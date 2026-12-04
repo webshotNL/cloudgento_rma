@@ -6,7 +6,7 @@
             <general>
                 <enabled>1</enabled>
                 <footer_label></footer_label>
-                <checkout_disclosure_text>U heeft het recht om binnen 14 dagen de overeenkomst te herroepen zonder opgave van redenen. U kunt uw herroepingsrecht uitoefenen via de link "{{footer_label}}" in de footer van onze website.</checkout_disclosure_text>
+                <checkout_disclosure_text>U heeft het recht om binnen 14 dagen de overeenkomst te herroepen zonder opgave van redenen. U kunt uw herroepingsrecht uitoefenen via de link "%footer_label%" in de footer van onze website.</checkout_disclosure_text>
             </general>
             <notifications>
                 <merchant_notify>0</merchant_notify>
