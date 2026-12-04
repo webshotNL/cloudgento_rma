@@ -1,0 +1,17 @@
+/*
+ * Withdrawal notice above the checkout. Luma pulls the "Sign In" link (.authentication-wrapper)
+ * 60px up into the area above the checkout, on the right; keep the notice out of that area.
+ */
+.checkout-index-index .withdrawal-checkout-disclosure {
+    box-sizing: border-box;
+    margin-bottom: 60px;
+}
+
+/* Desktop: the sign-in link sits in the right (sidebar) column, so keep the notice in the main column */
+@media (min-width: 768px) {
+    .checkout-index-index .withdrawal-checkout-disclosure {
+        margin-bottom: 20px;
+        max-width: 66.66666667%;
+        padding-right: 30px;
+    }
+}
