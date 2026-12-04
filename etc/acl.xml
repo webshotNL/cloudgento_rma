@@ -8,6 +8,7 @@
                     <resource id="Magento_Backend::stores_settings" title="Settings" sortOrder="10">
                         <resource id="Magento_Config::config" title="Configuration" sortOrder="20">
                             <resource id="Cloudgento_Rma::config"
+                                      translate="title"
                                       title="Cloudgento RMA Configuration"
                                       sortOrder="100"/>
                         </resource>
@@ -15,12 +16,15 @@
                 </resource>
                 <resource id="Magento_Backend::sales" title="Sales" sortOrder="20">
                     <resource id="Cloudgento_Rma::withdrawal"
+                              translate="title"
                               title="Return Requests"
                               sortOrder="100">
                         <resource id="Cloudgento_Rma::withdrawal_view"
+                                  translate="title"
                                   title="View Return Requests"
                                   sortOrder="10"/>
                         <resource id="Cloudgento_Rma::withdrawal_manage"
+                                  translate="title"
                                   title="Manage Return Requests"
                                   sortOrder="20"/>
                     </resource>
