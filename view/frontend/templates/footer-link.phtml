@@ -12,8 +12,7 @@ if (!$viewModel->isEnabled()) {
 }
 ?>
 <li class="nav item withdrawal-link">
-    <a href="<?= $escaper->escapeUrl($viewModel->getUrl()) ?>"
-       aria-label="<?= $escaper->escapeHtmlAttr(__('Withdraw from contract')) ?>">
+    <a href="<?= $escaper->escapeUrl($viewModel->getUrl()) ?>">
         <?= $escaper->escapeHtml($viewModel->getLabel()) ?>
     </a>
 </li>
